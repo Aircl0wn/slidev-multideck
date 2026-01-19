@@ -57,7 +57,7 @@ defineProps<{
 }
 
 .role {
-  color: var(--color-text-muted);
+  color: var(--color-text-muted, #888);
   margin-bottom: 0.5rem;
 }
 
@@ -67,6 +67,6 @@ defineProps<{
 }
 
 .social a {
-  color: var(--color-link);
+  color: var(--color-link, #3b82f6);
 }
 </style>

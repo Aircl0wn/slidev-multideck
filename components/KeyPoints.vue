@@ -31,7 +31,7 @@ withDefaults(defineProps<{
 
 .key-points h3 {
   margin-bottom: 1rem;
-  color: var(--color-text-heading);
+  color: var(--color-text-heading, #3b82f6);
 }
 
 .key-points ul {
@@ -49,6 +49,6 @@ withDefaults(defineProps<{
   content: '→';
   position: absolute;
   left: 0;
-  color: var(--color-primary);
+  color: var(--color-primary, #3b82f6);
 }
 </style>
